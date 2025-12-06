@@ -16,7 +16,7 @@ describe('Name of the Test Suite', () => {
 
     beforeAll(()=>{
 
-        console.log("****start user test****");
+        console.log("**** start user test ****");
 
     })
 
