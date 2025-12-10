@@ -1,6 +1,18 @@
 function sum(a, b) {
-    return a + b;
+if (a===b){
+    return 0
+
+}
+    return a + b ;
 }
 
 
-module.exports = sum;
+function multiple(a,b){
+
+    // if (a === b) return 1;
+    // return a * b;
+}
+module.exports = {
+    sum,
+    multiple
+};

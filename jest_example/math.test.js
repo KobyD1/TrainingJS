@@ -1,6 +1,8 @@
 
 
-const sum = require('./math');
+const {sum,multiple} = require('./math');
+
+
 
 
 
@@ -18,5 +20,17 @@ test('testing for sum function with zero ', () => {
 
     expect(sum(-2,0)).toBe(-2)
 })
+
+    test('skipping example testing for sum function with negative numbers ', () => {
+        expect(sum(-2,0)).toBe(2)
+
+    })
+
+    test('snapshot example ', () => {
+        expect(sum(2,5)).toMatchSnapshot()
+
+    })
+
+
 
 })

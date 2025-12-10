@@ -1,0 +1,12 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`testing for snapshot math module snapshot 1`] = `
+{
+  "multiple": [Function],
+  "sum": [Function],
+}
+`;
+
+exports[`testing for snapshot multiple snapshot 1`] = `undefined`;
+
+exports[`testing for snapshot sum snapshot 1`] = `5`;
